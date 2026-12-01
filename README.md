@@ -76,7 +76,7 @@ node dist/cli.js http://localhost:3000 --routes /pricing,/checkout,/dashboard
 
 > **Tip:** Run `npm link` once inside the cloned `smokeproof/` folder so `smokeproof ...` works globally from any repository.
 
-### Option B: Run via `npx` (Once published to npm)
+### Option B: Run via `npx`
 
 ```bash
 npx smokeproof chaos --cmd "npm run dev" http://localhost:3000 --scan-source
@@ -97,7 +97,7 @@ Outputs are saved automatically to `.smokeproof/`:
 ## Sample Output
 
 ```text
-SmokeProof v0.1.0   FAIL   Score: 0/100
+SmokeProof v0.2.0   FAIL   Score: 0/100
 Target: http://127.0.0.1:63822/  | Browser: Google Chrome  | Duration: 3.17s
 Routes: 1  | Findings: 10 (2 critical, 5 high, 2 medium, 1 low)
 
@@ -155,7 +155,7 @@ Add SmokeProof to your MCP client (`claude_desktop_config.json`, `.cursor/mcp.js
 }
 ```
 
-### `npx` Config (Once published to npm)
+### `npx` Config
 
 ```json
 {
